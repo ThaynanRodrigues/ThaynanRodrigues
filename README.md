@@ -1,57 +1,56 @@
-# 👋 Olá, eu sou o Thaynan
+# 👋 Hi, I'm Thaynan
 
-🎯 Analista de Dados | Ciência de Dados & Inteligência Artificial
+🎯 Data Analyst | Data Science & Artificial Intelligence
 
-📊 Foco em geração de insights estratégicos e suporte à tomada de decisões
-
----
-
-## 🚀 Sobre mim
-
-Pós-graduado em **Ciência de Dados e Inteligência Artificial** e certificado em **Análise de Dados**, com experiência no desenvolvimento de soluções analíticas orientadas a dados.
-
-Atuo na transformação de dados em informações relevantes para o negócio, utilizando técnicas de análise, modelagem e visualização para apoiar decisões estratégicas.
+📊 Focused on generating strategic insights and supporting data-driven decision-making
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+## 🚀 About Me
 
-* **Linguagens:** Python, SQL
-* **Análise de Dados:** Pandas, NumPy
-* **Visualização & BI:** Power BI, Looker Studio
-* **Planilhas:** Excel Avançado
-* **Banco de Dados:** MySQL, PostgreSQL
-* **Outros:** Git, GitHub
+Postgraduate professional in **Data Science and Artificial Intelligence** and certified in **Data Analytics**, with experience in developing data-driven analytical solutions.
+
+I specialize in transforming raw data into valuable business insights by applying data analysis, modeling, and visualization techniques to support strategic decision-making.
 
 ---
 
-## 📊 Principais Competências
+## 🛠️ Technologies & Tools
 
-* Análise exploratória de dados (EDA)
-* Tratamento e transformação de dados
-* Modelagem de dados
-* Criação de dashboards interativos e executivos
-* Desenvolvimento de indicadores (KPIs)
-* Geração de insights para negócio
-
----
-
-## 📂 Projetos
-
-🔹 **Análise de Dados e Dashboards**
-
-Desenvolvimento de projetos focados em análise de dados, construção de dashboards interativos e geração de insights utilizando ferramentas como Python, SQL e Power BI.
-
+* **Programming Languages:** Python, SQL
+* **Data Analysis:** Pandas, NumPy
+* **Business Intelligence & Visualization:** Power BI, Looker Studio
+* **Spreadsheets:** Advanced Excel
+* **Databases:** MySQL, PostgreSQL
+* **Other Tools:** Git, GitHub
 
 ---
 
-## 📫 Contato
+## 📊 Core Competencies
+
+* Exploratory Data Analysis (EDA)
+* Data Cleaning and Transformation
+* Data Modeling
+* Interactive and Executive Dashboard Development
+* KPI Design and Development
+* Business Insights Generation
+
+---
+
+## 📂 Projects
+
+🔹 **Data Analysis & Dashboard Development**
+
+Development of projects focused on data analysis, interactive dashboard creation, and insight generation using tools such as Python, SQL, and Power BI.
+
+---
+
+## 📫 Contact
 
 * 💼 LinkedIn: https://www.linkedin.com/in/thaynanrodrigues/
-* 📧 Email: thaynandata@gmail.com
+* 📧 Email: [thaynandata@gmail.com](mailto:thaynandata@gmail.com)
 
 ---
 
-## 📌 Objetivo
+## 📌 Career Objective
 
-Atuar como **Analista de Dados ou Cientista de Dados**, contribuindo com soluções orientadas a dados que gerem valor e apoiem decisões estratégicas.
+To work as a **Data Analyst** or **Data Scientist**, contributing to data-driven solutions that create business value and support strategic decision-making.
