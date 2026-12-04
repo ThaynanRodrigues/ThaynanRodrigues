@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Thaynan
 
-🎯 Data Analyst | Data Science & Artificial Intelligence
+🎯 Artificial Intelligence & Data Science
 
 📊 Focused on generating strategic insights and supporting data-driven decision-making
 
